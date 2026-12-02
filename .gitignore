@@ -7,3 +7,5 @@
 ./agent_by_langchain/chroma_lc
 
 ./agent_by_hand/chroma_db
+
+.idea/
