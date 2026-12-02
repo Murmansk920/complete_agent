@@ -1,0 +1,9 @@
+.venv
+
+./agent_by_hand/.env
+
+./agent_by_langchain/.env
+
+./agent_by_langchain/chroma_lc
+
+./agent_by_hand/chroma_db
